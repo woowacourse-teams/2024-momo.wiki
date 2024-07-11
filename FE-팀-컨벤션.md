@@ -31,11 +31,15 @@ interface 컴포넌트이름Props {
 
 1) Event
 Event Handler에 타입을 명시하고, react에서 import하는 방식을 사용한다.
+
+```tsx
 import type { ChangeEventHandler, FormEventHandler } from 'react';
 
 const handleChange: ChangeEventHandler<HTMLInputElement> = (e) => { /* ... */ }
 
 const handleSubmit: FormEventHandler<HTMLFormElement> = (e) => { /* ... */ }
+```
+
 Event Handler
 
 컴포넌트의 prop으로 넘기는 이벤트 핸들러는 on 접두사를 붙여주세요.
