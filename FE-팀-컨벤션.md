@@ -104,14 +104,13 @@ const handleDODODO = () => //...
 const handleLunchMenuDecide = () => //...
 ```
 
-<detail>
+<details>
+  <summary>이유 살펴보기</summary>
 
-<summary>이유 살펴보기</summary>
-
-> `*handleClick` 함수를 정의하였고 이를 `<button>`에 [[prop 형태로 전달](https://ko.react.dev/learn/passing-props-to-a-component)](https://ko.react.dev/learn/passing-props-to-a-component)하였습니다. 여기서 `handleClick`은 **이벤트 핸들러**입니다. 이벤트 핸들러 함수는 다음 특징을 가집니다.*
+> *`handleClick` 함수를 정의하였고 이를 `<button>`에 [prop 형태로 전달](https://ko.react.dev/learn/passing-props-to-a-component)하였습니다. 여기서 `handleClick`은 **이벤트 핸들러**입니다. 이벤트 핸들러 함수는 다음 특징을 가집니다.*
 > 
 > - *주로 컴포넌트 내부에서 정의됩니다.*
-> - `*handle`로 시작하고 그 뒤에 이벤트명을 붙인 함수명을 가집니다.*
+> - *`handle`로 시작하고 그 뒤에 이벤트명을 붙인 함수명을 가집니다.*
 > 
 > *관습적으로 `handle`로 시작하며 이벤트명을 이어 붙인 이벤트 핸들러 명명법이 일반적입니다. `onClick={handleClick}`, `onMouseEnter={handleMouseEnter}`와 같은 경우를 자주 볼 수 있을 것입니다.
 > 
@@ -119,17 +118,17 @@ const handleLunchMenuDecide = () => //...
 > 
 > *위 코드에서는 `Toolbar` 컴포넌트가 `PlayButton`과 `UploadButton`을 렌더링합니다.*
 > 
-> - `*PlayButton`은 `handlePlayClick`을 `Button` 내 `onClick` prop으로 전달합니다.*
-> - `*UploadButton`은 `() => alert('Uploading!')`을 `Button` 내 `onClick` prop으로 전달합니다.*
+> - *`PlayButton`은 `handlePlayClick`을 `Button` 내 `onClick` prop으로 전달합니다.*
+> - *`UploadButton`은 `() => alert('Uploading!')`을 `Button` 내 `onClick` prop으로 전달합니다.*
 > 
 > *최종적으로, `Button` 컴포넌트는 `onClick` prop을 받습니다. 이후 받은 prop을 브라우저 빌트인 `<button>`의 `onClick={onClick}`으로 직접 전달합니다. 이를 통해 React가 전달받은 함수를 클릭 시점에 호출함을 알 수 있습니다.*
 > 
 > *만약 [디자인 시스템](https://uxdesign.cc/everything-you-need-to-know-about-design-systems-54b109851969)을 적용한다면 버튼과 같은 컴포넌트는 동작을 지정하지 않고 스타일만 지정하는 것이 일반적입니다. 그 대신, `PlayButton`과 `UploadButton` 같은 컴포넌트가 이벤트 핸들러를 전달하도록 합니다.*
 > 
-> *[[참고](https://ko.react.dev/learn/responding-to-events#reading-props-in-event-handlers)](https://ko.react.dev/learn/responding-to-events#reading-props-in-event-handlers)*
+> *[참고](https://ko.react.dev/learn/responding-to-events#reading-props-in-event-handlers)*
 > 
 
-</detali>
+</details>
 
 ## 🪝 훅 ^^
 
@@ -162,10 +161,11 @@ const [harry, setHarry] = useState<Harry>({
 이 둘의 가장 핵심적인 차이는, **타입은 새 프로퍼티를 추가하도록 개방될 수 없는 반면, 인터페이스의 경우 항상 확장될 수 있다는 점입니다.**
 대부분의 경우 개인적 선호에 따라 인터페이스와 타입 중에서 선택할 수 있으며, 필요하다면 TypeScript가 다른 선택을 제안할 것입니다. **잘 모르겠다면, 우선 `interface`를 사용하고 이후 문제가 발생하였을 때 `type`을 사용하기 바랍니다.**
 
--* [[참고1](https://www.typescriptlang.org/ko/docs/handbook/2/everyday-types.html#%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)](https://www.typescriptlang.org/ko/docs/handbook/2/everyday-types.html#%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
+- *[참고1](https://www.typescriptlang.org/ko/docs/handbook/2/everyday-types.html#%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)*
 
-- [[참고2](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#differences-between-type-aliases-and-interfaces)](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#differences-between-type-aliases-and-interfaces)
+- *[참고2](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#differences-between-type-aliases-and-interfaces)*
 > 
+
 - **`interface`**
     - 컴포넌트의 props 타입을 정할 때 사용해요.
     - 확장성을 고려해야 하는 타입의 경우(즉, `extends` 키워드를 사용할 것이라 예상되는 경우) 사용해요.
@@ -187,7 +187,7 @@ const [harry, setHarry] = useState<Harry>({
 
 - `any` … 사용하지 말아요 ㅎ
 - 모듈화 한 타입을 import 할 경우에는 `import type` 으로 가져와요.
-    - [[consistent-type-imports](https://typescript-eslint.io/rules/consistent-type-imports/)](https://typescript-eslint.io/rules/consistent-type-imports/) 린트로 설정했어요 :) 🤗
+    - [consistent-type-imports](https://typescript-eslint.io/rules/consistent-type-imports/) 린트로 설정했어요 :) 🤗
 
 ## 🌊 상수 ^^
 
