@@ -1,8 +1,32 @@
 2024-momo FE 팀의 코드 컨벤션을 소개해요 :) 😊
 
+## 목차
+
+[🎁 컴포넌트](#컴포넌트)
+  1) [컴포넌트 생성 & export](#1-컴포넌트-생성--export)
+  2) [컴포넌트 props](#2-컴포넌트-props)
+  3) [컴포넌트 내부 이벤트 (onClick, etc...)](#3-컴포넌트-내부-이벤트-onclick-etc)
+
+[🪝 훅](#-훅)
+
+[🆎 타입](#타입)
+  1) [type vs interface](#1-type-vs-interface)
+  2) [Typescript 관련 기타 컨벤션](#2-typescript-관련-기타-컨벤션)
+[🌊 상수](#상수)
+
+[📂 디렉토리 구조](#디렉토리-구조)
+
+[🎨 css](#css)
+
+[📞 apis](#apis)
+
+[🧚 상태 관리 라이브러리](#상태-관리-라이브러리)
+
+---
+
 # 🚀 프론트엔드 코드 컨벤션
 
-## 🎁 컴포넌트 ^^
+## 🎁 컴포넌트
 
 ### 1) 컴포넌트 생성 & export
 
@@ -130,7 +154,7 @@ const handleLunchMenuDecide = () => //...
 
 </details>
 
-## 🪝 훅 ^^
+## 🪝 훅
 
 - 원시 타입의 경우 타입 추론을 활용해요.
 
@@ -150,7 +174,7 @@ const [harry, setHarry] = useState<Harry>({
 
 ```
 
-## 🆎 타입 ^^
+## 🆎 타입
 
 ### 1) type vs interface
 
@@ -189,7 +213,7 @@ const [harry, setHarry] = useState<Harry>({
 - 모듈화 한 타입을 import 할 경우에는 `import type` 으로 가져와요.
     - [consistent-type-imports](https://typescript-eslint.io/rules/consistent-type-imports/) 린트로 설정했어요 :) 🤗
 
-## 🌊 상수 ^^
+## 🌊 상수
 
 - 상수 : **`UPPER_SNAKE_CASE`**
     - 매직 넘버를 피해요 ^^
@@ -204,7 +228,7 @@ const CONSTANTS = {
 }
 ```
 
-## 📂 디렉토리 구조 ^^
+## 📂 디렉토리 구조
 
 - 컴포넌트 이름은 `PascalCase`로 해요.
 - 컴포넌트를 제외한 다른 파일 이름은 `camelCase`로 해요.
@@ -223,7 +247,7 @@ const CONSTANTS = {
 		ㄴ useCardNumbers.test.ts 
 ```
 
-## 🎨 css ^^
+## 🎨 css
 
 - [x]  속성 순서 (Stylelint 로 순서를 맞출 수 있도록 했다.)
     
@@ -232,7 +256,7 @@ const CONSTANTS = {
 - [ ]  메인 컬러
 - [ ]  타이포 그래피, 그라데이션, 디자인 토큰
 
-## 📞 apis ^^
+## 📞 apis
 
 - [ ]  어떤 API를 사용할 것인지 (fetch, axios)
 - [ ]  네트워크 요청 함수 컨벤션은 추후에 이야기 한다.
