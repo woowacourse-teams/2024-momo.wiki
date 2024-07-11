@@ -11,7 +11,7 @@
 
 ```jsx
 export default function Component(){
-  return <JSX />
+  return <TSX />
 }
 ```
 
