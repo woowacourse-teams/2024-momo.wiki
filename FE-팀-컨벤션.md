@@ -23,6 +23,7 @@
 [5. 📂 디렉토리 구조](#디렉토리-구조)
 
 [6. 🎨 css](#css)
+  1) [css prop 변수 네이밍 규칙](#css-prop-변수-네이밍-규칙)
 
 [7. 📞 apis](#apis)
 
@@ -255,10 +256,20 @@ const CONSTANTS = {
 
 ## 🎨 css
 
-- [x]  속성 순서 (Stylelint 로 순서를 맞출 수 있도록 했다.)
-    
-    일단은 스타일 라이브러리를 결정했고, css 컨벤션은 추후에 이야기 한다.
-    
+### css prop 변수 네이밍 규칙
+
+모든 css prop 변수 네이밍은 `s_` prefix를 사용한다.
+
+```tsx
+// example
+
+const s_name = css``;
+
+<div css={s_name}></div>
+```
+
+
+- [x]  속성 순서 (Stylelint 로 순서를 맞출 수 있도록 했다.) 
 - [ ]  메인 컬러
 - [ ]  타이포 그래피, 그라데이션, 디자인 토큰
 
